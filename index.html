@@ -61,7 +61,7 @@ footer{padding:28px 40px;text-align:center;color:var(--muted);font-size:14px;bor
 (function(){
 const CS="https://countrysmart.net";
 const AUTHOR=7;
-const BOOKS=[235118, 235117];
+const BOOKS=[235118, 235117, 235216, 235217, 235218];
 const clip=s=>{s=(s||"").replace(/<[^>]*>/g,"").replace(/\[\&hellip;\]|\[…\]/g,"").trim();return s.length>115?s.slice(0,115).trim()+"\u2026":s;};
 fetch(CS+"/wp-json/wp/v2/posts?per_page=50&_fields=id,link,date,author,title,excerpt,jetpack_featured_media_url")
  .then(r=>r.json()).then(posts=>{
