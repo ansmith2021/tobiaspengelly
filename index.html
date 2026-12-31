@@ -83,7 +83,7 @@ if(bb){
      bb.className="cs-grid books";
      bb.innerHTML=bks.map(function(b){
        var fm=b._embedded&&b._embedded["wp:featuredmedia"]&&b._embedded["wp:featuredmedia"][0];
-       var cover=b.csb_front_cover_url||(fm&&fm.source_url)||"";
+       var cover=b.csb_front_cover_url||(fm&&fm.source_url)||({235118:"https://countrysmart.net/wp-content/uploads/2026/08/Tech-Ethics-Unveiled-Front-Cover-683x1024.png"})[b.id]||"";
        var t=document.createElement("textarea"); t.innerHTML=b.title.rendered; var plain=t.value.replace(/<[^>]*>/g,"");
        var esc=function(v){return String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");};
        var fallback='<div class="cover bk-fallback">'+esc(plain)+'</div>';
