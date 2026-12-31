@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Tobias Pengelly — microchip</title>
+  <rect id="background" width="64" height="64" rx="12" fill="#0f1d38"/>
+  <g stroke="#8bdcff" stroke-width="6">
+    <path d="M24 4V16 M40 4V16 M24 48V60 M40 48V60 M4 24H16 M4 40H16 M48 24H60 M48 40H60"/>
+  </g>
+  <rect x="12" y="12" width="40" height="40" rx="5" fill="#f2ede4"/>
+  <rect x="18" y="18" width="28" height="28" rx="2" fill="#2f6df0"/>
+  <path d="M32 24V40 M24 32H40" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="27" y="27" width="10" height="10" rx="2" fill="#ffffff"/>
+
+</svg>
